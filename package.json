@@ -1,0 +1,33 @@
+{
+    "name": "kimi-webbridge",
+    "version": "0.1.2",
+    "description": "浏览器控制工具 — 让 AI Agent 通过 CLI 或 MCP 协议操控 Chrome 浏览器",
+    "type": "module",
+    "bin": {
+        "kimi-webbridge": "src/cli.js"
+    },
+    "exports": {
+        "./cli": "./src/cli.js",
+        "./mcp": "./src/mcp.js"
+    },
+    "scripts": {
+        "start": "node ./src/cli.js",
+        "start:mcp": "node ./src/mcp.js"
+    },
+    "keywords": [
+        "browser",
+        "automation",
+        "ai-agent",
+        "webridge",
+        "chrome-extension",
+        "mcp"
+    ],
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.9.0",
+        "ws": "^8.18.2"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "license": "MIT"
+}
